@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🏃 Jump Runner - Endless Game</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="game-container">
+    <!-- Sky Elements -->
+    <div class="sun"></div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+
+    <!-- Start Screen -->
+    <div class="start-screen" id="startScreen">
+      <div class="game-title">🏃 JUMP RUNNER</div>
+      <div class="instructions-box">
+        <div class="instructions">
+          Press <span class="key-hint">↑</span> or <span class="key-hint">SPACE</span> to JUMP!
+        </div>
+        <div class="instructions" style="font-size: 20px; margin-top: 15px;">
+          Avoid obstacles and survive as long as you can!
+        </div>
+      </div>
+      <button class="start-button" id="startButton">START GAME</button>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div class="game-over-screen hidden" id="gameOverScreen">
+      <div class="game-title" style="color: #f80505;">GAME OVER!</div>
+      <div class="final-score">Score: <span id="finalScore">0</span></div>
+      <div class="high-score">Best: <span id="highScore">0</span></div>
+      <div class="message" id="gameOverMessage"></div>
+      <button class="start-button" id="restartButton">PLAY AGAIN</button>
+    </div>
+
+    <!-- Score Display -->
+    <div class="score hidden" id="scoreDisplay">
+      <span class="score-label">SCORE</span>
+      <span id="score">0</span>
+    </div>
+
+    <!-- Combo Display -->
+    <div class="combo" id="comboDisplay">
+      COMBO: <span id="comboCount">0</span>
+    </div>
+
+    <!-- Jump Indicator -->
+    <div class="jump-indicator hidden" id="jumpIndicator">
+      Press ↑ or SPACE to Jump
+    </div>
+
+    <!-- Mobile Controls -->
+    <div class="mobile-controls">
+      <button class="jump-button" id="jumpButton">↑</button>
+    </div>
+
+    <!-- Ground -->
+    <div class="ground">
+      <div class="ground-line"></div>
+    </div>
+
+    <!-- Player -->
+    <div class="player hidden" id="player">🏃</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
